@@ -15,14 +15,11 @@ multi-agent/
 │   ├── MULTI_AGENT_OVERVIEW.md          (Full presentation deck)
 │   └── MULTI_AGENT_QUICK_REFERENCE.md   (Printable cheat sheet)
 │
-├── config/                      ← Configuration files
-│   ├── agent_baseline.md                (5 core roles definition)
-│   ├── MULTI_AGENT_GUIDE.md             (Usage documentation)
-│   ├── RELEASE_NOTES_MULTI_AGENT.md     (Feature changelog)
-│   └── CLAUDE_GLOBAL.md                 (Global instructions reference)
-│
-└── agents/                      ← Specialized agent definitions
-    └── wpxpert/                         (38 WordPress diagnostic agents)
+└── config/                      ← Configuration files
+    ├── agent_baseline.md                (5 core roles definition)
+    ├── MULTI_AGENT_GUIDE.md             (Usage documentation)
+    ├── RELEASE_NOTES_MULTI_AGENT.md     (Feature changelog)
+    └── CLAUDE_GLOBAL.md                 (Global instructions reference)
 ```
 
 ---
@@ -37,7 +34,7 @@ multi-agent/
 ### To Understand the System:
 1. Read `config/agent_baseline.md` (the 5 roles)
 2. Read `config/MULTI_AGENT_GUIDE.md` (extended guide)
-3. Browse `agents/wpxpert/` (specialized agents examples)
+3. Review presentation materials for examples
 
 ### To Implement in Your Project:
 1. Copy `config/agent_baseline.md` to `~/.claude/agent_baseline.md`
@@ -87,13 +84,6 @@ multi-agent/
 - **CLAUDE_GLOBAL.md** - Reference copy of global config
   - Shows how multi-agent integrates
   - Example configuration
-
-### Specialized Agents
-- **agents/wpxpert/** - 38 WordPress specialist agents
-  - 17 diagnostic agents
-  - 9 build tools
-  - 7 analysis agents
-  - 5 workflow agents
 
 ---
 
@@ -195,9 +185,9 @@ Use presentation materials in `presentation/` folder.
 ## 📝 Notes
 
 **Current Setup:**
-- Multi-agent system already active in your Claude Code
-- 38 WPXpert agents deployed
-- Two-tier system (general + specialized)
+- Multi-agent system with 5 core roles
+- Structured workflow for quality code delivery
+- Works with any Claude Code project
 
 **Team Adoption:**
 - Week 1: Try on one feature
